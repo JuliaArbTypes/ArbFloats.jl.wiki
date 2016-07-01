@@ -1,7 +1,7 @@
 ## TOPICS
 
 Arb
- 1. [About Arb](https://github.com/JuliaArbTypes/ArbFloats.jl.wiki/)
+ 1. [About Arb](https://github.com/JuliaArbTypes/ArbFloats.jl/wiki/Arb-(C-library))
  2. Using Arb
 
 Arb Intervals
