@@ -2,7 +2,7 @@
 
 Arb
  1. [About Arb](https://github.com/JuliaArbTypes/ArbFloats.jl/wiki/Arb-(C-library))
- 2. Using Arb
+ 2. [Using Arb](https://github.com/JuliaArbTypes/ArbFloats.jl/wiki/Using-Arb)
 
 Arb Intervals
  1. Implementation
